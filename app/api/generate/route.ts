@@ -32,9 +32,9 @@ function buildUTMUrl(params: UTMParams): string {
     url.searchParams.set('utm_term', params.motivation.toLowerCase().trim())
   }
 
-  // Custom agency param (as requested - not standard UTM)
+  // Custom agency param
   if (params.agency) {
-    url.searchParams.set('agency', params.agency.toLowerCase().trim())
+    url.searchParams.set('utm_agency', params.agency.toLowerCase().trim())
   }
 
   return url.toString()

@@ -1,6 +1,7 @@
 import { google } from 'googleapis'
 
-const SHEET_ID = process.env.GOOGLE_SHEET_ID || '1156mCkN81UIfPq5Fz_uzEnyX6Xixk8t1SvcUNaomBik'
+// Trim to remove any trailing newlines/whitespace from env var
+const SHEET_ID = (process.env.GOOGLE_SHEET_ID || '1156mCkN81UIfPq5Fz_uzEnyX6Xixk8t1SvcUNaomBik').trim()
 const SHEET_TAB = 'Automation'
 
 function getCredentials() {
